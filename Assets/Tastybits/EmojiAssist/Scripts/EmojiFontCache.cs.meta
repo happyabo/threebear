@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 62d2791aee8d34438a823de195f1b550
+timeCreated: 1575809637
+licenseType: Pro
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences:
+  - renderTexture: {fileID: 8400000, guid: 13eef56ba62b340ed82f373f8491dc06, type: 2}
+  - emojiFontShader: {fileID: 4800000, guid: e3ab0aefcbeb4497b9be4e1a315f213e, type: 3}
+  - fontMat: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

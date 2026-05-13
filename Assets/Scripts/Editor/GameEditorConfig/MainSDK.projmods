@@ -1,0 +1,47 @@
+{
+    "group": "WeChatSDK",
+    "libs": ["libz.dylib", "libsqlite3.0.dylib", "libc++.dylib", "libresolv.tbd"],
+    "frameworks": ["SystemConfiguration.framework", "CoreTelephony.framework", "Security.framework", "UserNotifications.framework","AssetsLibrary.framework", "WebKit.framework"],
+    "headerpaths": [],
+    "files": [],
+    "folders": [],
+    "excludes": ["^.*.meta$", "^.*.mdown$", "^.*.pdf$", "^.*.txt$", "^.*.DS_Store$"],
+    "compiler_flags": [],
+	"linker_flags": [],
+    "plist": {
+        "AllowMixedLocalizations" : true,
+        "urltype" : [
+            {
+                "role": "Editor",
+                "name" : "weixin",
+                "schemes":["wx1a34bb02c80f9e25"]
+            },
+            {
+                "role": "Editor",
+                "name" : "weixin2",
+                "schemes":["wx1a34bb02c80f9e25"]
+            },
+            {
+                "role": "Editor",
+                "name" : "mw",
+                "schemes":["dhqpyx"]
+            },
+            {
+                "role": "Editor",
+                "name" : "xianliao",
+                "schemes":["xianliaoeNaWBnQnErlT2akM"]
+            },
+            {
+                "role": "Editor",
+                "name" : "liaobei",
+                "schemes":["lbOKNaVz7RECkN"]
+            },
+	    {
+                "role": "Editor",
+                "name" : "jzqp",
+                "schemes":["jzqp"]
+            },
+        ],
+        "queriesschemes" : ["weixin", "wechat","alipay","alipays", "xianliao", "liaobeisdk"]
+    }
+}

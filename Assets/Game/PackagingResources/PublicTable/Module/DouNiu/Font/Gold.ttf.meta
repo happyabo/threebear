@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: de5ce01ee3866384c9d5eac7037daf34
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: ?????
+  fontNames:
+  - ?????
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 37f29947432cc68419e39be18acad2dd, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  userData: 
+  assetBundleName: publictable/module/douniu/font/gold.ttf
+  assetBundleVariant: 
